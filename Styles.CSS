@@ -1,0 +1,15 @@
+.Parent {
+    border: 1px solid red;
+    height: 500px;
+    display: flex ;
+    flex-direction: row;
+    justify-content: center;
+}
+#div2 {
+    order: -1;
+}
+.Child {
+    border: 1px solid green;
+    height: 100px;
+    width: 100px;
+}
